@@ -27,8 +27,8 @@ The source contains no tracking scripts or third-party fonts.
 
 Repository: https://github.com/TTD-Club/ttd-club.github.io
 
-Site: https://ttd-club.github.io/
+Site: https://ttd.dev/
 
 Pushes to `main` build with Jekyll and deploy through GitHub Actions to GitHub Pages.
 
-The intended future domain is `ttd.dev`. No custom domain or DNS configuration is applied yet. To move to that domain later, update `url` in `_config.yml`, configure the Pages custom domain, and set the required DNS records.
+The custom domain is `ttd.dev`. Namecheap uses an apex ALIAS record and a `www` CNAME, both targeting `ttd-club.github.io`. GitHub Pages manages the HTTPS certificate.
