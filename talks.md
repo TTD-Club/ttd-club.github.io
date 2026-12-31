@@ -4,6 +4,12 @@ title: Talks & Publications
 permalink: /talks/
 ---
 
+## [Breaking 17 Ransomware: Finding Crypto Failures with AI and TTD](https://re-verse.io/)
+
+[Xusheng Li](https://xusheng.dev) · March 11–13, 2027 · [RE//verse 2027](https://re-verse.io/) · Talk · Upcoming, accepted
+
+Adding time-travel debugging to Sogen and using it to analyze ransomware encryption, enabling file recovery for 48 ransomware samples—including 17 broken for the first time.
+
 ## [Kernel UaF to Root](https://www.eshard.com/blog/kernel-uaf-1-trigger)
 
 Quentin Buathier · October 15–November 9, 2026 · [eShard](https://www.eshard.com/) · Article series
@@ -18,24 +24,24 @@ A five-part series using time-travel debugging to follow kernel exploit developm
 
 ## [When AI Reverse Engineer Time Travels](https://saintcon.org/schedule/1237850/)
 
-[Kai Huang](https://github.com/kiwids0220) · October 28, 2026 · SAINTCON 2026 · Talk
+[Kai Huang](https://github.com/kiwids0220) · October 28, 2026 · [SAINTCON 2026](https://saintcon.org/) · Talk
 
 Using TTDObjectsPy to ground AI-assisted reverse engineering in recorded execution.
 
 ## [An Introduction to Time Travel Debugging](https://docs.google.com/document/d/15gbXsTtWyxlUr5bxWO0wvWNHDZqxqh_LEqLanyZpdyw/edit)
 
-[Josh Stroschein](https://www.thecyberyeti.com/) and Jae Young Kim · March 31, 2026 · FLARE Learning Hub · Guide
+[Josh Stroschein](https://www.thecyberyeti.com/) and Jae Young Kim · March 31, 2026 · [FLARE Learning Hub](https://github.com/mandiant/flare-learning-hub) · Guide
 
 An introduction to recording and replaying program execution with WinDbg time-travel debugging.
 
 ## [Breaking Encrypted USB Drives with Time-Travel Debugging](https://www.youtube.com/watch?v=Rv6jdnQ4YhY)
 
-[Xusheng Li](https://xusheng.dev) · March 7, 2026 · RE//verse 2026 · Talk · [Slides](https://github.com/xusheng6/breaking_encrypted_USB_drives_with_TTD/blob/main/Breaking_Encrypted_USB_Drives_v2.pdf)
+[Xusheng Li](https://xusheng.dev) · March 7, 2026 · [RE//verse 2026](https://re-verse.io/2026/) · Talk · [Slides](https://github.com/xusheng6/breaking_encrypted_USB_drives_with_TTD/blob/main/Breaking_Encrypted_USB_Drives_v2.pdf)
 
 An investigation of encrypted USB drives showing how time-travel debugging helps trace program behavior during reverse engineering.
 
 ## [Accelerating Malware Analysis with WinDbg Time Travel Debugging](https://defcon.org/html/defcon-33/dc-33-workshops.html#content_60678)
 
-[Josh Stroschein](https://www.thecyberyeti.com/) and Jae Young Kim · August 8, 2025 · DEF CON 33 · Workshop · [Slides](https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20workshops/DEF%20CON%2033%20-%20Workshops%20-%20Joshua%20_jstrosch_%20Stroschein%20-%20Accelerating%20Malware%20Analysis%20with%20WinDbg%20Time%20Travel%20Debugging%20-%20Slides.pdf)
+[Josh Stroschein](https://www.thecyberyeti.com/) and Jae Young Kim · August 8, 2025 · [DEF CON 33](https://defcon.org/html/defcon-33/dc-33-index.html) · Workshop · [Slides](https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20workshops/DEF%20CON%2033%20-%20Workshops%20-%20Joshua%20_jstrosch_%20Stroschein%20-%20Accelerating%20Malware%20Analysis%20with%20WinDbg%20Time%20Travel%20Debugging%20-%20Slides.pdf)
 
 A hands-on workshop on using WinDbg time-travel debugging to investigate malware through recorded execution.
