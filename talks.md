@@ -1,0 +1,41 @@
+---
+layout: page
+title: Talks & Publications
+permalink: /talks/
+---
+
+## [Kernel UaF to Root](https://www.eshard.com/blog/kernel-uaf-1-trigger)
+
+Quentin Buathier · October 15–November 9, 2026 · [eShard](https://www.eshard.com/) · Article series
+
+A five-part series using time-travel debugging to follow kernel exploit development from a use-after-free to root access.
+
+1. [Freeing an Object That’s Still in Use](https://www.eshard.com/blog/kernel-uaf-1-trigger)
+2. [Reclaiming the Freed Slot](https://www.eshard.com/blog/kernel-uaf-2-leak)
+3. [Forging a Node for a Kernel Write](https://www.eshard.com/blog/kernel-uaf-to-root-3-write)
+4. [Arbitrary Read by Repurposing a Page](https://www.eshard.com/blog/kernel-uaf-4-read)
+5. [Walking the Kernel to Root](https://www.eshard.com/blog/kernel-uaf-5-root)
+
+## [When AI Reverse Engineer Time Travels](https://saintcon.org/schedule/1237850/)
+
+[Kai Huang](https://github.com/kiwids0220) · October 28, 2026 · SAINTCON 2026 · Talk
+
+Using TTDObjectsPy to ground AI-assisted reverse engineering in recorded execution.
+
+## [An Introduction to Time Travel Debugging](https://docs.google.com/document/d/15gbXsTtWyxlUr5bxWO0wvWNHDZqxqh_LEqLanyZpdyw/edit)
+
+[Josh Stroschein](https://www.thecyberyeti.com/) and Jae Young Kim · March 31, 2026 · FLARE Learning Hub · Guide
+
+An introduction to recording and replaying program execution with WinDbg time-travel debugging.
+
+## [Breaking Encrypted USB Drives with Time-Travel Debugging](https://www.youtube.com/watch?v=Rv6jdnQ4YhY)
+
+[Xusheng Li](https://xusheng.dev) · March 7, 2026 · RE//verse 2026 · Talk · [Slides](https://github.com/xusheng6/breaking_encrypted_USB_drives_with_TTD/blob/main/Breaking_Encrypted_USB_Drives_v2.pdf)
+
+An investigation of encrypted USB drives showing how time-travel debugging helps trace program behavior during reverse engineering.
+
+## [Accelerating Malware Analysis with WinDbg Time Travel Debugging](https://defcon.org/html/defcon-33/dc-33-workshops.html#content_60678)
+
+[Josh Stroschein](https://www.thecyberyeti.com/) and Jae Young Kim · August 8, 2025 · DEF CON 33 · Workshop · [Slides](https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20workshops/DEF%20CON%2033%20-%20Workshops%20-%20Joshua%20_jstrosch_%20Stroschein%20-%20Accelerating%20Malware%20Analysis%20with%20WinDbg%20Time%20Travel%20Debugging%20-%20Slides.pdf)
+
+A hands-on workshop on using WinDbg time-travel debugging to investigate malware through recorded execution.

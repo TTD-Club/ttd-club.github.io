@@ -1,0 +1,29 @@
+---
+---
+
+// Minima layout and typography, with a dark palette as the default.
+$background-color: #181a1b;
+$text-color: #e1e3e6;
+$brand-color: #8ab4f8;
+$grey-color: #a3a8ae;
+$grey-color-light: #35393e;
+$grey-color-dark: #c5c9cf;
+@import "minima";
+
+:root { color-scheme: dark; }
+a:visited { color: #c3a5e8; }
+a:hover { color: #b8d2fc; }
+a:focus-visible, label:focus-visible { outline: 2px solid $brand-color; outline-offset: 4px; }
+.site-title, .site-title:visited { color: $text-color; }
+.site-header { border-top-color: #50565e; }
+.site-nav .menu-icon > svg { fill: $text-color; }
+pre, code { background-color: #23272d; border-color: $grey-color-light; }
+blockquote { color: $grey-color; }
+.svg-icon { fill: $grey-color; }
+table { color: $text-color; }
+table tr:nth-child(even) { background-color: #23272d; }
+table th { background-color: #292e35; border-color: $grey-color-light; }
+table td { border-color: $grey-color-light; }
+
+.footer-summary { margin-bottom: 0; color: $grey-color; font-size: 15px; }
+.footer-summary a { margin-left: 12px; white-space: nowrap; }

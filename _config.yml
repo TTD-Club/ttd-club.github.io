@@ -1,0 +1,15 @@
+title: TTD Club
+description: A community for time-travel debugging.
+url: https://ttd-club.github.io
+baseurl: ""
+theme: minima
+header_pages:
+  - work.md
+  - talks.md
+  - people.md
+github_username: TTD-Club
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
