@@ -4,7 +4,7 @@ title: People
 permalink: /people/
 ---
 
-These are some of the people involved in TTD Club.
+These are some of the people involved in TTD Club. Other members are not listed here.
 
 ## [Xusheng Li](https://xusheng.dev)
 
@@ -25,5 +25,3 @@ Researcher at [eShard](https://www.eshard.com/).
 ## [Josh Stroschein](https://www.thecyberyeti.com/) (CyberYeti)
 
 Reverse engineer with Google's FLARE team and creator of The Cyber Yeti ([GitHub](https://github.com/jstrosch)).
-
-Some members prefer not to be listed here.
