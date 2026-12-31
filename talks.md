@@ -4,6 +4,13 @@ title: Talks & Publications
 permalink: /talks/
 ---
 
+## [Agent Identity theft is not a joke, Jim! Millions of agents suffer every year!](https://sessionize.com/s/kai-huang/agent-identity-theft-is-not-a-joke-jim-millions-of/203021) <a class="entry-anchor" href="#agent-identity-theft-is-not-a-joke-jim-millions-of-agents-suffer-every-year" aria-label="Link to Agent Identity theft is not a joke, Jim! Millions of agents suffer every year!">#</a>
+{: #agent-identity-theft-is-not-a-joke-jim-millions-of-agents-suffer-every-year }
+
+[Kai Huang](https://github.com/kiwids0220) · April 26–27, 2027 · [SO-CON 2027](https://socon.specterops.io/) · Talk · Upcoming
+
+Using time-travel debugging to research Microsoft’s new agent identity model and what it means for red team operators, with a tool release for hands-on learning.
+
 ## [Breaking 17 Ransomware: Finding Crypto Failures with AI and TTD](https://re-verse.io/) <a class="entry-anchor" href="#breaking-17-ransomware-finding-crypto-failures-with-ai-and-ttd" aria-label="Link to Breaking 17 Ransomware: Finding Crypto Failures with AI and TTD">#</a>
 {: #breaking-17-ransomware-finding-crypto-failures-with-ai-and-ttd }
 
