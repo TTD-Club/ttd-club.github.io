@@ -23,6 +23,9 @@ TTD lets you record a program's execution and revisit it later. You can move bac
 - [Agent Identity theft is not a joke, Jim! Millions of agents suffer every year!](https://sessionize.com/s/kai-huang/agent-identity-theft-is-not-a-joke-jim-millions-of/203021)<br>
   [Kai Huang](https://github.com/kiwids0220) · April 26–27, 2027 · [SO-CON 2027](https://socon.specterops.io/) · Talk · Upcoming
 
+- [Trusted by Default: Owning the Enterprise Through Its Own Management Plane](https://entrypoint.fr/talks/owning-the-management-plane/)<br>
+  [Kai Huang](https://github.com/kiwids0220) · March 20, 2027 · [Entrypoint 2027](https://entrypoint.fr/) · Talk · Upcoming, accepted
+
 - [Breaking 17 Ransomware: Finding Crypto Failures with AI and TTD](https://re-verse.io/)<br>
   [Xusheng Li](https://xusheng.dev) · March 11–13, 2027 · [RE//verse 2027](https://re-verse.io/) · Talk · Upcoming, accepted
 
