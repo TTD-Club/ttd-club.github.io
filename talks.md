@@ -11,6 +11,13 @@ permalink: /talks/
 
 Using time-travel debugging to research Microsoft’s new agent identity model and what it means for red team operators, with a tool release for hands-on learning.
 
+## [Trusted by Default: Owning the Enterprise Through Its Own Management Plane](https://entrypoint.fr/talks/owning-the-management-plane/) <a class="entry-anchor" href="#trusted-by-default-owning-the-enterprise-through-its-own-management-plane" aria-label="Link to Trusted by Default: Owning the Enterprise Through Its Own Management Plane">#</a>
+{: #trusted-by-default-owning-the-enterprise-through-its-own-management-plane }
+
+[Kai Huang](https://github.com/kiwids0220) · March 20, 2027 · [Entrypoint 2027](https://entrypoint.fr/) · Talk · Upcoming, accepted
+
+Vulnerability research into the software enterprises trust to run, patch, back up, and monitor their fleets, showing how flaws in these management tools can lead to privileged code execution and domain takeover.
+
 ## [Breaking 17 Ransomware: Finding Crypto Failures with AI and TTD](https://re-verse.io/) <a class="entry-anchor" href="#breaking-17-ransomware-finding-crypto-failures-with-ai-and-ttd" aria-label="Link to Breaking 17 Ransomware: Finding Crypto Failures with AI and TTD">#</a>
 {: #breaking-17-ransomware-finding-crypto-failures-with-ai-and-ttd }
 
